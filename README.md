@@ -1,4 +1,4 @@
-👨‍💻 Forth-year student at the Faculty of Electronic Engineering in Niš, Serbia 🎓
+👨‍💻 Master's student in Artificial Intelligence and Machine Learning at the University of Niš 🎓
 
 Passionate about exploring the intersections of technology and creativity. 💡
 
