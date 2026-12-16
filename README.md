@@ -6,7 +6,6 @@ Passionate about exploring the intersections of technology and creativity. 💡
 
     --> Cybersecurity
     --> Artificial Intelligence
-    --> Web Development
     --> Software Development
     
       
